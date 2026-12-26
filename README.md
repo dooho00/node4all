@@ -4,6 +4,8 @@ This repository is the official implementation of **[Node4All: Learning Node Rep
 
 Node4All studies node representation learning beyond a fixed dataset: a shared encoder should transfer to unseen graphs whose node count, graph structure, feature dimensionality, and feature semantics differ from the pretraining source. The implementation pretrains an encoder on synthetic Node4All graphs, freezes the encoder during adaptation, and trains lightweight dataset-specific predictors for downstream node classification.
 
+**Licensing** · [Code (Apache-2.0)](LICENSE) · [Pretrained checkpoints (CC BY-NC-ND 4.0, noncommercial)](checkpoints/README.md)
+
 ## Method Overview
 
 <table>
@@ -140,6 +142,14 @@ By default, experiment outputs are written under timestamped folders in `results
 ## Citation
 
 Citation details will be added after the paper is officially published.
+
+## License
+
+The project's source code, scripts and environment configuration are available under [Apache-2.0](LICENSE), including for commercial use.
+
+The [supplied pretrained checkpoints](checkpoints/README.md) are licensed separately under [CC BY-NC-ND 4.0](LICENSE-MATERIALS). Commercial use of these weights requires separate permission. The checkpoint terms cover the supplied weights even when loaded by another project.
+
+Original documentation and figures retain their existing [CC BY-NC-ND 4.0](LICENSE-MATERIALS) terms except where separately licensed. Papers, third-party materials, datasets and dependencies remain subject to their respective terms.
 
 ## Contact
 
